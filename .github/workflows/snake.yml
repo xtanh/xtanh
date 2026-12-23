@@ -2,6 +2,7 @@ name: Generate Snake
 on:
   push:
     branches: [main]
+    paths-ignore: ['README.md']
   schedule:
     - cron: '17 0 * * *'
   workflow_dispatch:
